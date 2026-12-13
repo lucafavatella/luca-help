@@ -78,7 +78,7 @@ e.g.:
 https://pi.dev/packages/@everyx/pi-read-doc
 using `anydoc`.
 Extracts info from documents,
-in some cases using OCR,
+optionally using remote OCR service,
 producing Markdown.
 
 It does not list `eml` among the supported formats.
