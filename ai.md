@@ -1,34 +1,11 @@
-## Privacy-focused online chatbots
+## Privacy-focused AI providers
 
-* https://lumo.proton.me ([docs](https://proton.me/lumo))
-* Also:
-  * https://duck.ai
-    * [Especially](https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy) models hosted on Tinfoil.
-    * Uploaded ["images and files
-      are sent to the third-party content moderation provider
-      outside of the encrypted channel"](https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy).
-  * https://search.brave.com/ask
-    * [Nebius never sees your IP address.
-      Additionally ... we enable Zero Data Retention.
-      This means that user prompts and responses
-      are never stored after the request is processed.
-      This data is never used
-      for model training or any other purpose.](https://search.brave.com/help/privacy-policy)
-
-## Remote privacy-focused API providers
-
-* https://proton.me/lumo/api (OpenAI-compatible, [docs](https://lumo.proton.me/guest/docs/api))
-* https://tinfoil.sh/pricing#api
-
-Also:
-* https://brave.com/search/api/
-  * Answers (OpenAI-compatible) and Search (raw data, you bring your own LLM).
-  * ["A record of search queries ...
-    is retained for a maximum of 90 days
-    for the purpose of billing Search API account holders and for troubleshooting
-    subject to Brave’s legal obligations."](https://api-dashboard.search.brave.com/documentation/resources/privacy-notice)
-    * ["Option for Zero Data Retention (Enterprise clients),
-      subject to Brave’s legal obligations."](https://api-dashboard.search.brave.com/documentation/resources/privacy-notice)
+| Service | Type | Never trains on your data | Doesn't log your chats | Can't share your data | High-privacy jurisdiction | Open source |
+|---|---|---|---|---|---|---|
+| [Lumo](https://lumo.proton.me)<br><br>Lumo API | Chat<br><br>API ([OpenAI-compatible](https://lumo.proton.me/guest/docs/api)) | [✅](https://proton.me/support/lumo-privacy#no-training) (also confirmed for [API](https://lumo.proton.me/guest/docs/api)) | [✅](https://proton.me/support/lumo-privacy#no-logs) (also [no IP address, timestamp](https://proton.me/support/lumo-privacy#:~:text=Does%20Lumo%20store%20any%20metadata%20about%20my%20chats?)) | [✅](https://proton.me/support/lumo-privacy#no-data-sharing) | ✅ — [Lumo runs in Switzerland/EU](https://proton.me/blog/lumo-code-api) | |
+| [Duck.ai](https://duck.ai) | Chat | ✅ for Tinfoil-provided models: [technical no-training via TEE](https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy)<br>⚠️ for non-Tinfoil model providers: [contractual no-training](https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy) | [✅](https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy) | ⚠️ [uploaded images and files sent to third-party moderator outside the encrypted channel](https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy)<br><br>⚠️ for Tinfoil-provided models: anonymity only<br>❌ for non-Tinfoil: [shared with model provider](https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy) | | |
+| Tinfoil | API ([OpenAI-compatible](https://tinfoil.sh/pricing#api))<br><br>[Chat](https://tinfoil.sh/pricing#chat) | [✅](https://docs.tinfoil.sh/security#6-tinfoil-has-nothing-to-hand-over-or-train-on) | [✅](https://tinfoil.sh/privacy#retention-and-deletion) | [✅](https://docs.tinfoil.sh/security#6-tinfoil-has-nothing-to-hand-over-or-train-on)<br>✅ in Tinfoil Chat: [one bit per conversation](https://tinfoil.sh/security-and-privacy-faq) is attached to the account potentially leading to [account suspension](https://tinfoil.sh/safety-and-safeguards#safeguards) | | [✅](https://docs.tinfoil.sh/security#3-the-code-is-public-and-the-enclave-proves-it-runs-that-code) |
+| [Ask Brave](https://search.brave.com/ask)<br><br>[Brave Search API](https://brave.com/search/api/) | Chat<br><br>API: Answers ([OpenAI-compatible](https://brave.com/search/api/))<br>API: Search (raw data, bring your own LLM) | [✅](https://search.brave.com/help/privacy-policy#:~:text=This%20data%20is%20never%20used%20for%20model%20training) | ✅ in Ask Brave: [server-side for 24h, encrypted with client key](https://search.brave.com/help/privacy-policy#:~:text=In%20order%20to,on%20your%20device.)<br><br>⚠️ in API: [90-day query retention](https://api-dashboard.search.brave.com/documentation/resources/privacy-notice#:~:text=A%20record%20of,Brave’s%20legal%20obligations.) | ⚠️ [via Nebius; anonymity only](https://search.brave.com/help/privacy-policy#:~:text=Ask%20Brave%20uses,any%20other%20purpose.) | | |
 
 ## Open source (weights, training data, code) machine learning models
 
