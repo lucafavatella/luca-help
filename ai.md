@@ -13,9 +13,16 @@
 
 * https://proton.me/lumo/api (OpenAI-compatible, [docs](https://lumo.proton.me/guest/docs/api))
 * https://tinfoil.sh/pricing#api
-* ? https://brave.com/search/api/
-  * Answers (OpenAI-compatible)
-  * Search (raw data, you bring your own LLM)
+
+Also:
+* https://brave.com/search/api/
+  * Answers (OpenAI-compatible) and Search (raw data, you bring your own LLM).
+  * ["A record of search queries ...
+    is retained for a maximum of 90 days
+    for the purpose of billing Search API account holders and for troubleshooting
+    subject to Brave’s legal obligations."](https://api-dashboard.search.brave.com/documentation/resources/privacy-notice)
+    * ["Option for Zero Data Retention (Enterprise clients),
+      subject to Brave’s legal obligations."](https://api-dashboard.search.brave.com/documentation/resources/privacy-notice)
 
 ## Open source (weights, training data, code) machine learning models
 
