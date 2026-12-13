@@ -4,9 +4,9 @@
 * Also:
   * https://duck.ai
     * [Especially](https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy) models hosted on Tinfoil.
-    * ["All uploaded images and files are scanned ...
-      by a third-party content moderation provider
-      and, in some cases, the model provider."](https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy)
+    * Uploaded ["images and files
+      are sent to the third-party content moderation provider
+      outside of the encrypted channel"](https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy).
   * ? https://search.brave.com/ask
 
 ## Remote privacy-focused API providers
