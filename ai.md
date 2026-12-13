@@ -1,6 +1,6 @@
 ## Privacy-focused online chatbots
 
-* https://lumo.proton.me
+* https://lumo.proton.me ([docs](https://proton.me/lumo))
 * Also:
   * https://duck.ai
     * [Especially](https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy) models hosted on Tinfoil.
