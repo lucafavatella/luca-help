@@ -8,7 +8,7 @@
 
 ## Remote privacy-focused API providers
 
-* https://proton.me/lumo/api
+* https://proton.me/lumo/api (OpenAI-compatible, [docs](https://lumo.proton.me/guest/docs/api))
 * https://tinfoil.sh/pricing#api
 
 ## Open source (weights, training data, code) machine learning models
