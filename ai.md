@@ -137,7 +137,7 @@ https://www.aimadetools.com/blog/how-to-run-apertus-locally/ says ok on CPU:
 ## Foundational datasets for open pretraining
 
 * Common Crawl
-  * Public domain web corpus (~344 TiB, March 2026).
+  * Publicly accessible web corpus (~344 TiB, March 2026).
   * Raw base for many derivatives.
 * OSCAR
   * Filtered, cleaned Common Crawl in multiple languages.
