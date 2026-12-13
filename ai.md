@@ -147,7 +147,8 @@ https://www.aimadetools.com/blog/how-to-run-apertus-locally/ says ok on CPU:
 * mC4
   * Multilingual Common Crawl variant for cross-language training.
 * RedPajama-Data. By Together AI. Apache 2.0.
-  * ~100B documents replicating LLaMA-style training from Common Crawl.
+  * Recipe for dataset for training LLMs.
+  * Includes also Common Crawl.
   * Enables reproducible pretraining.
 * The Pile. By EleutherAI. MIT.
   * 825 GB, 22 diverse sources (books, papers, GitHub, etc.).
