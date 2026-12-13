@@ -122,6 +122,11 @@ Tool: Ollama (MIT) / llama.cpp (MIT).
 * Apertus 1.1 Mini 0.5B Instruct (https://www.apertus-ai.org/pages/documentation/)
 * Apertus 1.1 Mini 1.5B Instruct (https://www.apertus-ai.org/pages/documentation/)
 
+https://apertus-ai.org/articles/2026-06-apertus-mini/ says:
+
+> ... optimized for use in memory- or compute-constrained AI systems,
+> such as portable or embedded devices.
+
 https://www.aimadetools.com/blog/how-to-run-apertus-locally/ says ok on CPU:
 
 > | Model | BF16 VRAM | ... | Minimum hardware |
