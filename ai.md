@@ -76,13 +76,6 @@ e.g.:
 * Convert websites to Markdown (using `crawlberg`).
 * Programming languages parsing.
 
-###### anydoc
-
-https://pi.dev/packages/@everyx/pi-read-doc
-using `anydoc`
-optionally uses remote OCR service
-and does not list `eml` among the supported formats.
-
 ###### Notes on file conversion
 
 A set of tools for converting files to Markdown is:
