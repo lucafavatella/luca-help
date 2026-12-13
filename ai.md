@@ -3,7 +3,10 @@
 * https://lumo.proton.me
 * Also:
   * https://duck.ai
-    * Especially models hosted on Tinfoil (see https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy)
+    * [Especially](https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy) models hosted on Tinfoil.
+    * ["All uploaded images and files are scanned ...
+      by a third-party content moderation provider
+      and, in some cases, the model provider."](https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy)
   * ? https://search.brave.com/ask
 
 ## Remote privacy-focused API providers
