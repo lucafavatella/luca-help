@@ -7,7 +7,13 @@
     * Uploaded ["images and files
       are sent to the third-party content moderation provider
       outside of the encrypted channel"](https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy).
-  * ? https://search.brave.com/ask
+  * https://search.brave.com/ask
+    * [Nebius never sees your IP address.
+      Additionally ... we enable Zero Data Retention.
+      This means that user prompts and responses
+      are never stored after the request is processed.
+      This data is never used
+      for model training or any other purpose.](https://search.brave.com/help/privacy-policy)
 
 ## Remote privacy-focused API providers
 
