@@ -8,7 +8,7 @@
 
 ## Remote privacy-focused API providers
 
-* https://lumo.proton.me (to be released end 2026)
+* https://proton.me/lumo/api
 * https://tinfoil.sh/pricing#api
 
 ## Open source (weights, training data, code) machine learning models
