@@ -13,6 +13,9 @@
 
 * https://proton.me/lumo/api (OpenAI-compatible, [docs](https://lumo.proton.me/guest/docs/api))
 * https://tinfoil.sh/pricing#api
+* ? https://brave.com/search/api/
+  * Answers (OpenAI-compatible)
+  * Search (raw data, you bring your own LLM)
 
 ## Open source (weights, training data, code) machine learning models
 
